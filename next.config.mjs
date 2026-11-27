@@ -7,6 +7,12 @@ const nextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "images.unsplash.com" },
+      { protocol: "https", hostname: "images.openai.com" },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {
